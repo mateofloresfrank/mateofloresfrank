@@ -19,7 +19,7 @@ I'm a detail-oriented technician with a focus on **Infrastructure, Linux, and Cl
 ### 📚 Education & Certs
 - **Analista de Sistemas** | *Starting 2026*
 - **Google IT Support Professional Certificate** | *In Progress*
-- **English Level:** C1 (Advanced)
+- **English Level:** C1 (Advanced) [EF SET Certificate](https://cert.efset.org/1Py4mF)
 
 ---
 
